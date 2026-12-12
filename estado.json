@@ -164,6 +164,16 @@
    "quando": "2026-12-11T01:12:14",
    "titulo": "Moradia em Banda T4 / Covilhã, Covilhã",
    "preco": 195600
+  },
+  "imovirtual:19388884": {
+   "quando": "2026-12-12T01:14:33",
+   "titulo": "Apartamento T4 / Covilhã, Covilhã",
+   "preco": 150000
+  },
+  "imovirtual:9000062397": {
+   "quando": "2026-12-12T01:14:33",
+   "titulo": "Moradia em Banda T4 / Covilhã, Covilhã",
+   "preco": 195600
   }
  },
  "cache_detalhes": {
@@ -705,6 +715,18 @@
    "casas_banho": 2,
    "ano": null,
    "elevador": null,
+   "obra_nova": false
+  },
+  "imovirtual:19388884": {
+   "casas_banho": 2,
+   "ano": null,
+   "elevador": null,
+   "obra_nova": false
+  },
+  "imovirtual:9000062397": {
+   "casas_banho": 2,
+   "ano": null,
+   "elevador": true,
    "obra_nova": false
   }
  }
