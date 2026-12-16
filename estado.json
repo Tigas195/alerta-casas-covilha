@@ -189,6 +189,16 @@
    "quando": "2026-12-15T04:37:58",
    "titulo": "Moradia em Banda T4 / Covilhã, Covilhã",
    "preco": 195600
+  },
+  "imovirtual:9000062411": {
+   "quando": "2026-12-16T18:44:37",
+   "titulo": "T3 transformado em T2 - Av. 25 Abril  / Calçada Alta / UBI",
+   "preco": 199000
+  },
+  "imovirtual:19395073": {
+   "quando": "2026-12-16T18:44:37",
+   "titulo": "Moradia em Banda T4 / Covilhã, Covilhã",
+   "preco": 180000
   }
  },
  "cache_detalhes": {
@@ -758,6 +768,18 @@
   },
   "imovirtual:9000062406": {
    "casas_banho": 2,
+   "ano": null,
+   "elevador": null,
+   "obra_nova": false
+  },
+  "imovirtual:9000062411": {
+   "casas_banho": 2,
+   "ano": null,
+   "elevador": true,
+   "obra_nova": false
+  },
+  "imovirtual:19395073": {
+   "casas_banho": 3,
    "ano": null,
    "elevador": null,
    "obra_nova": false
