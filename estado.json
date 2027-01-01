@@ -847,6 +847,12 @@
    "ano": 1978,
    "elevador": null,
    "obra_nova": false
+  },
+  "imovirtual:9000062459": {
+   "casas_banho": 2,
+   "ano": 1978,
+   "elevador": null,
+   "obra_nova": false
   }
  }
 }
